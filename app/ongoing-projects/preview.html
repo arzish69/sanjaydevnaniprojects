@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preview: Ongoing Projects | Pardis</title>
+<!-- Preview only. Needs internet for the Tailwind CDN. The real page is page.tsx -->
+<script src="https://cdn.tailwindcss.com"></script>
+<style>body{font-family:Arial,Helvetica,sans-serif;color:#171717}</style>
+</head>
+<body>
+
+<header class="fixed top-0 z-50 w-full border-b border-gray-100 bg-white py-4 shadow-md">
+  <nav class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between">
+      <a href="#" class="flex items-center"><img src="logo.png" alt="Pardis" class="h-auto w-[110px] md:w-[150px]"></a>
+      <div class="hidden items-center space-x-10 md:flex text-sm font-bold lg:text-base text-[#1D427A]">
+        <a href="#" class="hover:text-[#A6192E]">Home</a>
+        <a href="#" class="hover:text-[#A6192E]">Projects</a>
+        <a href="#" class="hover:text-[#A6192E]">Connect</a>
+        <a href="#" class="hover:text-[#A6192E]">Locations</a>
+        <a href="#" class="hover:text-[#A6192E]">Blog</a>
+        <a href="#" class="hover:text-[#A6192E]">About</a>
+        <a href="#" class="rounded-md border-2 border-[#1D427A] bg-[#1D427A] px-6 py-2 text-white hover:border-[#A6192E] hover:bg-[#A6192E]">Contact Us</a>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="bg-[#1D427A] pb-16 pt-32 text-white md:pt-36">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <h1 class="max-w-2xl text-4xl font-bold tracking-tight md:text-5xl">Ongoing projects, on site today</h1>
+      <p class="mt-4 max-w-xl text-lg text-slate-200">Where each Pardis building stands right now. Updated as work moves from slab to slab.</p>
+    </div>
+  </section>
+
+  <section id="projects" class="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8"></section>
+
+  <section class="mt-8 bg-[#1D427A] py-12 text-center text-white">
+    <div class="mx-auto max-w-3xl px-4">
+      <p class="text-xl font-semibold">Want to visit a site or know more about a project?</p>
+      <p class="mt-2 text-slate-200">Call <a href="tel:+919833555680" class="underline">+91 9833555680</a> or email <a href="mailto:sales.pardis@gmail.com" class="underline">sales.pardis@gmail.com</a></p>
+      <a href="#" class="mt-6 inline-block rounded-md border-2 border-white px-6 py-2 font-bold transition-all duration-300 hover:bg-white hover:text-[#1D427A]">Contact Us</a>
+    </div>
+  </section>
+</main>
+
+<footer class="bg-[#1D427A] text-white">
+  <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 gap-8 md:grid-cols-4 text-sm text-slate-200">
+      <div><h3 class="mb-4 text-xl font-bold text-white">Pardis</h3><p>Bringing affordable luxury to Mumbai's real estate. Trusted builders in Chembur and Bandra.</p></div>
+      <div><h3 class="mb-4 text-lg font-semibold text-white">Quick Links</h3><ul class="space-y-2"><li>Projects</li><li>About Us</li><li>Blog</li><li>Contact</li></ul></div>
+      <div><h3 class="mb-4 text-lg font-semibold text-white">Locations</h3><ul class="space-y-2"><li>Flats in Bandra</li><li>Flats in Chembur</li><li>Flats in Khar</li><li>Flats in Kurla</li></ul></div>
+      <div><h3 class="mb-4 text-lg font-semibold text-white">Contact</h3><ul class="space-y-2"><li>UNIT NO 704, 7th Floor,</li><li>Pavilion Business Square, Sindhi Society,</li><li>Above MC Donald, Mumbai-400071</li><li>Phone: +91 9833555680</li><li>Email: sales.pardis@gmail.com</li></ul></div>
+    </div>
+    <div class="mt-8 border-t border-[#2d5595] pt-8 text-center text-sm text-slate-200">&copy; 2026 Pardis. All rights reserved.</div>
+  </div>
+</footer>
+
+<script>
+var projects=[
+ {id:"sai-saburi",name:"Sai Saburi",badge:"Nearing possession",near:true,headline:"Superstructure is ready. Plastering is in progress.",slabs:1,solid:true,caption:"Superstructure complete",
+  stages:[["Slabs and superstructure","Complete","done"],["Plastering","In progress","live"],["Finishing and handover","Next","next"]]},
+ {id:"chitragandha",name:"Pardis Chitragandha",badge:"Under construction",headline:"11th slab cast.",slabs:11,caption:"11 slabs cast",
+  stages:[["Foundation and podium","Complete","done"],["Slab casting","11th slab done, upper floors continue","live"],["Plastering and finishing","Upcoming","next"]]},
+ {id:"shivansh",name:"Pardis Shivansh",badge:"Under construction",headline:"4th slab cast.",slabs:4,caption:"4 slabs cast",
+  stages:[["Foundation","Complete","done"],["Slab casting","4th slab done, upper floors continue","live"],["Plastering and finishing","Upcoming","next"]]}
+];
+var dot={done:"border-[#1D427A] bg-[#1D427A]",live:"border-[#A6192E] bg-[#A6192E]",next:"border-gray-300 bg-white"};
+var html=projects.map(function(p){
+  var stack=p.solid?'<div class="h-24 w-24 rounded-sm bg-[#1D427A]"></div>':
+    '<div class="flex w-24 flex-col-reverse gap-[3px]">'+Array.from({length:p.slabs}).map(function(_,i){return '<div class="h-[11px] rounded-[1px] '+(i===p.slabs-1?'bg-[#A6192E]':'bg-[#1D427A]')+'"></div>';}).join("")+'</div>';
+  var stages=p.stages.map(function(s){return '<li class="relative pb-5 pl-6 last:pb-0"><span class="absolute -left-[7px] top-1.5 h-3 w-3 rounded-full border-2 '+dot[s[2]]+'"></span><span class="block font-medium text-gray-900">'+s[0]+'</span><span class="block text-sm text-gray-500">'+s[1]+'</span></li>';}).join("");
+  return '<article id="'+p.id+'" class="grid grid-cols-1 gap-6 border-b border-gray-200 py-10 md:grid-cols-[160px_1fr] md:gap-10"><figure class="flex flex-col justify-end md:items-start">'+stack+'<figcaption class="mt-2 text-sm text-gray-500">'+p.caption+'</figcaption></figure><div><h2 class="text-2xl font-bold tracking-tight text-[#1D427A] md:text-3xl">'+p.name+'</h2><span class="mt-2 inline-block rounded-full px-3 py-1 text-sm font-semibold text-white '+(p.near?'bg-[#1D427A]':'bg-[#A6192E]')+'">'+p.badge+'</span><p class="mt-4 text-lg font-semibold text-gray-900">'+p.headline+'</p><ol class="mt-6 border-l-2 border-gray-200">'+stages+'</ol></div></article>';
+}).join("");
+document.getElementById("projects").innerHTML=html+'<p class="pt-6 text-sm text-gray-500">Progress last updated: October 2026. Completed Pardis buildings are on the <a href="#" class="text-[#1D427A] underline">Projects</a> page.</p>';
+</script>
+</body>
+</html>
