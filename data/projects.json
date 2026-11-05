@@ -343,11 +343,11 @@
     "id": "12",
     "slug": "pardis-shingadia",
     "name": "Pardis Shingadia",
-    "status": "ongoing",
+    "status": "completed",
     "location": "1st Gaothan Road, Mahadeo Wadi, Chembur Gaothan, Chembur, Mumbai, Maharashtra 400071",
     "area": "Chembur",
     "tagline": "Premium Living in Chembur",
-    "description": "Pardis Shingadia is an ongoing residential project in the heart of Sandu garden, Chembur, offering modern apartments with premium finishes and excellent connectivity.",
+    "description": "Pardis Shingadia is a completed residential project in the heart of Sandu garden, Chembur, offering modern apartments with premium finishes and excellent connectivity. The Occupation Certificate (OC) was received on 24 September 2026.",
     "bhkTypes": ["2 BHK"],
     "amenities": [
       "Lift with Power Backup",
@@ -365,10 +365,10 @@
     "reraQrCode": "/images/pardisshingadia_qr.png",
     "mahareraPdf": "/pdfs/pardis-shingadia-rera.pdf",
     "isReraRegistered": true,
-    "possession": "Under Construction - June 2028",
+    "possession": "Completed - OC received 24 September 2026",
     "price": "SOLD OUT",
     "metaTitle": "Pardis Shingadia - 2 BHK Homes in Sandu garden, Chembur",
-    "metaDescription": "Discover Pardis Shingadia, an ongoing residential project offering modern apartments in Sandu garden, Chembur."
+    "metaDescription": "Discover Pardis Shingadia, a completed residential project offering modern apartments in Sandu garden, Chembur. OC received."
   },
   {
     "id": "13",
@@ -428,7 +428,7 @@
     "name": "Pardis Shivansh",
     "status": "ongoing",
     "location": "Kurla East, Shiv Shrushti, Chembur-Kurla zone, Mumbai, Maharashtra",
-    "area": "Kurla",
+    "area": "Chembur",
     "tagline": "Excellence in Living",
     "description": "Pardis Shivansh is an ongoing residential development in Chembur offering thoughtfully designed apartments with modern amenities and excellent connectivity.",
     "bhkTypes": ["2 BHK"],
@@ -446,8 +446,8 @@
     "isReraRegistered": true,
     "possession": "Under Construction - 2028",
     "price": "Contact for pricing",
-    "metaTitle": "Pardis Shivansh - Ongoing Project in Kurla East",
-    "metaDescription": "Pardis Shivansh is an ongoing residential project in Kurla East with modern amenities and excellent connectivity."
+    "metaTitle": "Pardis Shivansh - Ongoing Project in Chembur",
+    "metaDescription": "Pardis Shivansh is an ongoing residential project in Chembur with modern amenities and excellent connectivity."
   },
   {
     "id": "16",
@@ -457,7 +457,7 @@
     "location": "355, 21st Rd, Pali Village, Bandra West, Mumbai, Maharashtra 400050",
     "area": "Bandra",
     "tagline": "A New Beginning",
-    "description": "Pardis Tonian is a proposed residential project in Bandra. Currently in the discussion phase with landowners, this project represents our commitment to creating quality homes in prime locations.",
+    "description": "Pardis Tonian is an ongoing residential project in Bandra, offering quality homes in a prime location. Work is currently in progress.",
     "bhkTypes": ["2 BHK", "3 BHK"],
     "amenities": [
       "Close to Link Road",
@@ -468,8 +468,7 @@
       "Modern Amenities"
     ],
     "highlights": [
-      "Currently in discussion with landowners",
-      "Prime Chembur location",
+      "Prime Bandra location",
       "Work in Progress",
       "Quality residential concept"
     ],
@@ -478,18 +477,18 @@
     "isReraRegistered": false,
     "possession": "To be announced",
     "price": "To be announced",
-    "metaTitle": "Pardis Tonian - Proposed Project in Bandra",
-    "metaDescription": "Pardis Tonian is a proposed residential project in Bandra. Currently in discussions with landowners."
+    "metaTitle": "Pardis Tonian - Ongoing Project in Bandra",
+    "metaDescription": "Pardis Tonian is an ongoing residential project in Bandra, Mumbai. Work is currently in progress."
   },
   {
     "id": "17",
     "slug": "parvati-niwas-pardis",
     "name": "Parvati Pardis",
-    "status": "proposed",
+    "status": "ongoing",
     "location": "Bandra, Mumbai, Maharashtra",
     "area": "Bandra",
     "tagline": "Divine Living Spaces",
-    "description": "Parvati Pardis is a proposed residential project in Bandra. We are in active discussions with landowners to bring this project to life, offering quality homes in a well-connected neighborhood.",
+    "description": "Parvati Pardis is an ongoing residential project in Bandra, offering quality homes in a well-connected neighbourhood. Excavation work is currently in progress.",
     "bhkTypes": ["1 BHK", "2 BHK"],
     "amenities": [
       "Quality Specifications",
@@ -497,17 +496,16 @@
       "Convenient Location"
     ],
     "highlights": [
-      "In talks with landowners",
+      "Excavation work in progress",
       "Strategic Bandra location",
-      "Development Agreement being negotiated",
-      "Residential concept in planning"
+      "Quality homes in a well-connected neighbourhood"
     ],
     "images": [],
     "featuredImage": "",
     "possession": "To be announced",
     "price": "To be announced",
-    "metaTitle": "Parvati Niwas Pardis - Proposed Project in Bandra",
-    "metaDescription": "Parvati Niwas Pardis is a proposed residential project in Bandra. Currently in advanced discussions."
+    "metaTitle": "Parvati Pardis - Ongoing Project in Bandra",
+    "metaDescription": "Parvati Pardis is an ongoing residential project in Bandra, Mumbai. Excavation work is currently in progress."
   },
   {
     "id": "18",

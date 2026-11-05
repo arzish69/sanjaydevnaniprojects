@@ -71,10 +71,10 @@ export default function Header() {
           {/* Desktop Nav */}
           <div className="hidden md:flex items-center space-x-10">
             {[
-          { name: "Home", href: "/" },
-          { name: "Projects", href: "/projects" },
-          { name: "Ongoing", href: "/ongoing-projects" },
-          { name: "Connect", href: "/connect" },
+              { name: "Home", href: "/" },
+              { name: "Projects", href: "/projects" },
+              { name: "Ongoing", href: "/ongoing-projects" },
+              { name: "Connect", href: "/connect" },
             ].map((item) => (
               <Link
                 key={item.name}
@@ -197,6 +197,7 @@ export default function Header() {
               {[
                 { name: "Home", href: "/" },
                 { name: "Projects", href: "/projects" },
+                { name: "Ongoing", href: "/ongoing-projects" },
                 { name: "Connect", href: "/connect" },
               ].map((item) => (
                 <Link
