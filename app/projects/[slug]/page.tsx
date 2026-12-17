@@ -11,9 +11,11 @@ interface ProjectPageProps {
 }
 
 export async function generateStaticParams() {
-  return projects.map((project) => ({
-    slug: project.slug,
-  }));
+  // Projects with their own website get no page here; vercel.json redirects
+  // their old /projects/<slug> address to that site.
+  return (projects as Project[])
+    .filter((project) => !project.externalUrl)
+    .map((project) => ({ slug: project.slug }));
 }
 
 export async function generateMetadata({ params }: ProjectPageProps): Promise<Metadata> {

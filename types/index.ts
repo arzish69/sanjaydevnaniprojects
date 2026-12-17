@@ -20,6 +20,13 @@ export interface Project {
   price?: string;
   metaTitle: string;
   metaDescription: string;
+  // Set when the project has its own website: links go there and no
+  // /projects/<slug> page is built (vercel.json redirects that address).
+  externalUrl?: string;
+}
+
+export function projectHref(project: Pick<Project, "slug" | "externalUrl">): string {
+  return project.externalUrl || `/projects/${project.slug}`;
 }
 
 export interface BlogPost {

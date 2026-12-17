@@ -57,7 +57,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // and can hurt your rankings with thin/duplicate content pages.
   const projectPages = projects
     .filter((project) =>
-      project.status === "completed" || project.status === "ongoing"
+      (project.status === "completed" || project.status === "ongoing") &&
+      !("externalUrl" in project && project.externalUrl)
     )
     .map((project) => ({
       url: `${baseUrl}/projects/${project.slug}`,

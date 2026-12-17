@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { Project } from "@/types";
+import { Project, projectHref } from "@/types";
 
 interface ProjectCardProps {
   project: Project;
@@ -91,7 +91,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
         {!hideViewDetails && (
           <div className="mt-auto pt-4">
             <Link
-              href={`/projects/${project.slug}`}
+              href={projectHref(project)}
               className="inline-block bg-[#1D427A] text-white px-6 py-2 rounded-md hover:bg-[#A6192E] transition-colors font-semibold text-base"
             >
               View Details

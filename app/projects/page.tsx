@@ -4,7 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import projects from "@/data/projects.json";
-import { Project } from "@/types";
+import { Project, projectHref } from "@/types";
 import ScrollToTop from "@/components/ScrollToTop";
 
 type FilterStatus = "all" | "proposed" | "ongoing" | "completed";
@@ -63,7 +63,7 @@ function ProjectCard({ project }: { project: Project }) {
 
         {/* Content */}
         <div className="p-5 flex flex-col flex-grow bg-white">
-          <Link href={`/projects/${project.slug}`} className="group">
+          <Link href={projectHref(project)} className="group">
             <h3 className="text-xl font-bold text-[#1D427A] mb-1 group-hover:text-[#A6192E] transition-colors">
               {project.name}
             </h3>
@@ -124,7 +124,7 @@ function ProjectCard({ project }: { project: Project }) {
 
       {/* Content */}
       <div className="p-5 flex flex-col flex-grow">
-        <Link href={`/projects/${project.slug}`} className="group">
+        <Link href={projectHref(project)} className="group">
           <h3 className="text-xl font-bold text-[#1D427A] mb-1 group-hover:text-[#A6192E] transition-colors">
             {project.name}
           </h3>
@@ -159,7 +159,7 @@ function ProjectCard({ project }: { project: Project }) {
         <div className="mt-auto space-y-2">
           {!hideViewDetails && (
             <Link
-              href={`/projects/${project.slug}`}
+              href={projectHref(project)}
               className="block w-full text-center bg-[#1D427A] text-white py-2.5 rounded-lg font-medium hover:bg-[#A6192E] transition-colors"
             >
               View Details
