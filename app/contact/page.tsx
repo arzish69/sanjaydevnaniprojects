@@ -126,10 +126,10 @@ export default function ContactPage() {
                   </h3>
                   <p className="text-slate-700 ml-7">
                     <a
-                      href="tel:+91XXXXXXXXXX"
+                      href="tel:+919673000777"
                       className="hover:text-[#1D427A] transition-colors"
                     >
-                      +91 9833555680
+                      +91 9673000777
                     </a>
                   </p>
                 </div>

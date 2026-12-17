@@ -289,8 +289,8 @@ export default function OngoingProjectsPage() {
           <p className="text-2xl font-bold">Want to visit a site or know more about a project?</p>
           <p className="mt-3 text-slate-200">
             Call{" "}
-            <a href="tel:+919833555680" className="font-semibold underline hover:text-white">
-              +91 9833555680
+            <a href="tel:+919673000777" className="font-semibold underline hover:text-white">
+              +91 9673000777
             </a>{" "}
             or email{" "}
             <a href="mailto:sales.pardis@gmail.com" className="font-semibold underline hover:text-white">

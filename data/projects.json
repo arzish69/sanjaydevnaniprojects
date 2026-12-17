@@ -515,7 +515,7 @@
     "location": "Khar, Mumbai, Maharashtra",
     "area": "Khar",
     "tagline": "Elevated Living Experience",
-    "description": "Neelgiri is a proposed residential project in Khar. Currently in the discussion phase with landowners, this project aims to deliver quality homes with modern amenities.",
+    "description": "Neelgiri is an ongoing residential project in Khar. This project aims to deliver quality homes with modern amenities.",
     "bhkTypes": ["1 BHK", "2 BHK"],
     "amenities": ["Modern Amenities", "Quality Construction", "Prime Location"],
     "highlights": [
@@ -528,8 +528,8 @@
     "featuredImage": "",
     "possession": "To be announced",
     "price": "To be announced",
-    "metaTitle": "Neelgiri - Proposed Project in Khar",
-    "metaDescription": "Neelgiri is a proposed residential project in Chembur. Currently in discussions with landowners."
+    "metaTitle": "Neelgiri - Project in Khar",
+    "metaDescription": "Neelgiri is a residential project near Khar Station."
   },
   {
     "id": "19",
@@ -703,5 +703,38 @@
     "price": "SOLD OUT",
     "metaTitle": "Harchand Smruti - Luxury 1 & 2 BHK Apartments in Chembur",
     "metaDescription": "Harchand Smruti offers ready-to-move premium residences in Sindhi Society, Chembur. Spacious layouts, peaceful surroundings, and excellent city connectivity."
+  },
+  {
+    "id": "26",
+    "slug": "crystal",
+    "name": "New Crystal 2",
+    "status": "proposed",
+    "location": "Sindhi Society, Chembur, Mumbai, Maharashtra 400071",
+    "area": "Chembur",
+    "tagline": "An Oasis of Calm in Bustling Chembur",
+    "description": "Crystal is a prospective residential development located in the well-established Sindhi Society area of Chembur. Designed for families seeking spacious homes, the project offers privacy, low-density living, and excellent access to schools, markets, and key transport routes.",
+    "bhkTypes": ["1 BHK", "2 BHK"],
+    "amenities": [
+      "Rooftop Garden",
+      "Valet Parking",
+      "Clubhouse",
+      "Swimming Pool",
+      "Near Schools/Colleges",
+      "Gym"
+    ],
+    "highlights": [
+      "Located in Sindhi Society, Chembur",
+      "Spacious and well-ventilated residences",
+      "Peaceful residential neighborhood",
+      "Limited residences for privacy",
+      "Metro Connectivity",
+      "Young Neighbourhood"
+    ],
+    "images": [],
+    "featuredImage": "/",
+    "possession": "20xx",
+    "price": "SOLD OUT",
+    "metaTitle": "Crystal - Luxury 1 & 2 BHK Apartments in Chembur",
+    "metaDescription": "Crystal offers ready-to-move premium residences in Sindhi Society, Chembur. Spacious layouts, peaceful surroundings, and excellent city connectivity."
   }
 ]

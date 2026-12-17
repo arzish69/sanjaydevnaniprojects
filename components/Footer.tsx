@@ -109,10 +109,10 @@ export default function Footer() {
               <li>Above MC Donald, Mumbai-400071</li>
               <li>
                 <a
-                  href="tel:+919833555680"
+                  href="tel:+919673000777"
                   className="hover:text-white transition-colors duration-200"
                 >
-                  Phone: +91 9833555680
+                  Phone: +91 9673000777
                 </a>
               </li>
               <li>

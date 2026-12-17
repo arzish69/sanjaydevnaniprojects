@@ -1,6 +1,16 @@
 {
   "redirects": [
     {
+      "source": "/projects/pardis-chitragandha/:path*",
+      "destination": "https://chitragandha-microsite.vercel.app/",
+      "permanent": false
+    },
+    {
+      "source": "/projects/pardis-chitragandha.html",
+      "destination": "https://chitragandha-microsite.vercel.app/",
+      "permanent": false
+    },
+    {
       "source": "/:path*",
       "has": [{ "type": "host", "value": "www.pardis.in" }],
       "destination": "https://pardis.in/:path*",

@@ -77,7 +77,7 @@ export const organizationSchema = {
   url: SITE_URL,
   logo: `${SITE_URL}/logo.png`,
   description: DEFAULT_DESCRIPTION,
-  telephone: "+91-9833555680",
+  telephone: "+91-9673000777",
   email: "sales.pardis@gmail.com",
   address: {
     "@type": "PostalAddress",
@@ -106,7 +106,7 @@ export const localBusinessSchema = {
   image: `${SITE_URL}/logo.png`,
   "@id": SITE_URL,
   url: SITE_URL,
-  telephone: "+91-9833555680",
+  telephone: "+91-9673000777",
   email: "sales.pardis@gmail.com",
   address: {
     "@type": "PostalAddress",
